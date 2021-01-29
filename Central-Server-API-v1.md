@@ -37,6 +37,18 @@ Unsubscribe from the specified subserver.
 
 Response data: empty object
 
+## `/api/v1/subserver/:name/posts/text`
+**POST** `/api/v1/subserver/:name/posts/text`
+
+Create a text post for the following subserver. Request must be sent using `multipart/form-data`.
+
+- `subserver`: string,
+- `title`: string,
+- `text`: string,
+- ``
+
+Response data: empty object
+
 # Types
 ## User
 - username: `string`,
