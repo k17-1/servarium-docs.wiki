@@ -41,9 +41,9 @@ Response data: empty object
 ## User
 - username: `string`,
 - avatar: `string|null`,
-- karma: number,
-- lang: string,
-- registration: date (UTC) in format DD/MM/YY
+- karma: `number`,
+- lang: `string`,
+- registration: `date` (UTC) in format DD/MM/YY
 
 Example:
 ```json
@@ -52,6 +52,26 @@ Example:
   "avatar": null,
   "karma": -10,
   "lang": "ru",
+  "registration": "10/02/21"
+}
+```
+
+## Subserver
+- name: `string`,
+- owner: `string`, username,
+- title: `string`,
+- avatar: `string|null`,
+- address: `string`, address of the subserver,
+- registration: date (UTC) in format DD/MM/YY,
+
+Example:
+```json
+{
+  "name": "College \"Server\"",
+  "owner": "Otradskaya",
+  "title": "Paradise on the Earth",
+  "avatar": null,
+  "address": "server.od.ua/api",
   "registration": "10/02/21"
 }
 ```
