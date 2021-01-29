@@ -17,7 +17,7 @@ Add an avatar to the self. The request sends using `multipart/form-data`.
 
 - `image`: blob.
 
-Response: TODO
+Response data: empty object
 
 ## `/api/v1/users/subscribe`
 **POST** `/api/v1/users/subscribe`
@@ -26,7 +26,7 @@ Subscribe to the specified subserver.
 
 - `subserver`: string.
 
-Response: TODO
+Response data: empty object
 
 ## `/api/v1/users/unsubscribe`
 **POST** `/api/v1/users/unsubscribe`
@@ -35,7 +35,7 @@ Unsubscribe from the specified subserver.
 
 - `subserver`: string.
 
-Response: TODO
+Response data: empty object
 
 # Types
 ## User
