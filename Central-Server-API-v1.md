@@ -8,7 +8,7 @@ Creates a user.
 - `password`: string
 - `email`: string
 
-Response data:
+Response data: [`User`](User)
 
 ## `/api/v1/users/avatar`
 **POST** `/api/v1/users/avatar`
