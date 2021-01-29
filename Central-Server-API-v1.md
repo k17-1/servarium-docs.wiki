@@ -1,3 +1,4 @@
+# Schema
 ## `/api/v1/users/`
 **PUT** `/api/v1/users/`
 
@@ -7,7 +8,7 @@ Creates a user.
 - `password`: string
 - `email`: string
 
-Response: TODO
+Response data:
 
 ## `/api/v1/users/avatar`
 **POST** `/api/v1/users/avatar`
@@ -35,3 +36,22 @@ Unsubscribe from the specified subserver.
 - `subserver`: string.
 
 Response: TODO
+
+# Types
+## User
+- username: `string`,
+- avatar: `string|null`,
+- karma: number,
+- lang: string,
+- registration: date (UTC) in format DD/MM/YY
+
+Example:
+```json
+{
+  "username": "Andrey",
+  "avatar": null,
+  "karma": -10,
+  "lang": "ru",
+  "registration": "10/02/21"
+}
+```
