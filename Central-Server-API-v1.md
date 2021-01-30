@@ -152,7 +152,7 @@ Example:
 {
   "owner": "Otradskaya",
   "community": "College_Server",
-  "title": "Why you should choose the College Server"
+  "title": "Why you should choose the College Server",
   "id": "the_best_college",
   "hash": "sdfhy24q3gyb35hg5b",
 }
