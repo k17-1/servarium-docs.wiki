@@ -81,6 +81,13 @@ Unsubscribe from the specified community.
 
 Response data: empty object
 
+## `/api/v1/users/:user/posts`
+**GET** `/api/v1/users/:user/posts?page=N&count=M&sort=SORT`
+
+Get M posts at the N page with a SORT sorting.
+
+Response data: empty object
+
 ## `/api/v1/community/:name/posts/text`
 **POST** `/api/v1/community/:name/posts/text`
 
