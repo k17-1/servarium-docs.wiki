@@ -1,14 +1,49 @@
 # Schema
-## `/api/v1/users/`
-**PUT** `/api/v1/users/`
+## `/api/v1/users/register`
+**POST** `/api/v1/users/register`
 
-Creates a user.
+Register a user.
 
 - `username`: string
 - `password`: string
 - `email`: string
 
 Response data: [`User`](#User)
+
+## `/api/v1/users/auth`
+**POST** `/api/v1/users/auth`
+
+Authorize a user. Returns the token which is must be put in the `Authorization` header like this: `Authorization: bearer <token>`.
+
+- `username`: string
+- `password`: string
+
+Response data: 
+```
+{
+  "user": User,
+  "token": "abcd1234",
+}
+```
+
+## `/api/v1/users/reset_request`
+**POST** `/api/v1/users/reset_request`
+
+Sends link for the restore the password.
+
+- `email`: string,
+
+Response data: nothing
+
+## `/api/v1/users/reset`
+**POST** `/api/v1/users/reset`
+
+Reset the password.
+
+- `password`: string,
+- `token`: string,
+
+Response data: nothing
 
 ## `/api/v1/users/avatar`
 **POST** `/api/v1/users/avatar`
@@ -19,12 +54,21 @@ Add an avatar to the self. The request sends using `multipart/form-data`.
 
 Response data: empty object
 
+## `/api/v1/users/about`
+**POST** `/api/v1/users/about`
+
+Sets information in the "about" field.
+
+- `about`: string,
+
+Response data: empty object
+
 ## `/api/v1/users/subscribe`
 **POST** `/api/v1/users/subscribe`
 
 Subscribe to the specified subserver.
 
-- `subserver`: string.
+- `subserver`: string
 
 Response data: empty object
 
