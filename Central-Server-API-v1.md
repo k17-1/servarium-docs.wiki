@@ -86,7 +86,7 @@ Response data: empty object
 
 Get M posts at the N page with a SORT sorting.
 
-Response data: empty object
+Response data: array of [`PostInfo`](#PostInfo)
 
 ## `/api/v1/community/:name/posts/text`
 **POST** `/api/v1/community/:name/posts/text`
@@ -121,7 +121,7 @@ Example:
 ```
 
 ## Community
-- name: `string`,
+- name: `string`, slug,
 - owner: `string`, username,
 - title: `string`,
 - avatar: `string|null`,
@@ -131,7 +131,7 @@ Example:
 Example:
 ```json
 {
-  "name": "College \"Server\"",
+  "name": "College_Server",
   "owner": "Otradskaya",
   "title": "Paradise on the Earth",
   "avatar": null,
@@ -139,3 +139,28 @@ Example:
   "registration": "10/02/21"
 }
 ```
+
+## PostInfo
+- owner: `string`,
+- community: `string`,
+- title: `string`,
+- id: `string`, an unique identifier for the post,
+- hash: `string`, the hash of the title+body+author
+
+Example:
+```json
+{
+  "owner": "Otradskaya",
+  "community": "College_Server",
+  "title": "Why you should choose the College Server"
+  "id": "the_best_college",
+  "hash": "sdfhy24q3gyb35hg5b",
+}
+```
+
+
+
+
+
+
+
