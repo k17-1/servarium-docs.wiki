@@ -66,30 +66,31 @@ Response data: empty object
 ## `/api/v1/users/subscribe`
 **POST** `/api/v1/users/subscribe`
 
-Subscribe to the specified subserver.
+Subscribe to the specified community.
 
-- `subserver`: string
+- `community`: string
 
 Response data: empty object
 
 ## `/api/v1/users/unsubscribe`
 **POST** `/api/v1/users/unsubscribe`
 
-Unsubscribe from the specified subserver.
+Unsubscribe from the specified community.
 
-- `subserver`: string.
+- `community`: string.
 
 Response data: empty object
 
-## `/api/v1/subserver/:name/posts/text`
-**POST** `/api/v1/subserver/:name/posts/text`
+## `/api/v1/community/:name/posts/text`
+**POST** `/api/v1/community/:name/posts/text`
 
-Create a text post for the following subserver. Request must be sent using `multipart/form-data`.
+Create a text post for the following community. Request must be sent using `multipart/form-data`.
 
-- `subserver`: string,
+- `community`: string,
 - `title`: string,
 - `text`: string,
-- ``
+- `media`: number, count of the media files,
+- `mediaN`: blob, where N - index of the media, 
 
 Response data: empty object
 
@@ -112,12 +113,12 @@ Example:
 }
 ```
 
-## Subserver
+## Community
 - name: `string`,
 - owner: `string`, username,
 - title: `string`,
 - avatar: `string|null`,
-- address: `string`, address of the subserver,
+- address: `string`, address of the community,
 - registration: date (UTC) in format DD/MM/YY,
 
 Example:
