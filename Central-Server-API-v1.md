@@ -82,9 +82,9 @@ Unsubscribe from the specified community.
 Response data: empty object
 
 ## `/api/v1/users/:user/posts`
-**GET** `/api/v1/users/:user/posts?page=N&count=M&sort=SORT`
+**GET** `/api/v1/users/:user/posts?page=N&count=M`
 
-Get M posts at the N page with a SORT sorting.
+Get M posts at the N page with.
 
 Response data: array of [`PostInfo`](#PostInfo)
 
@@ -100,6 +100,13 @@ Create a text post for the following community. Request must be sent using `mult
 - `mediaN`: blob, where N - index of the media, 
 
 Response data: empty object
+
+## `/api/v1/community/:community/posts`
+**GET** `/api/v1/community/:community/posts?page=N&count=M`
+
+Get M posts at the N page.
+
+Response data: array of [`PostInfo`](#PostInfo)
 
 # Types
 ## User
