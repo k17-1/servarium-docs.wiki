@@ -107,6 +107,8 @@ Response data: empty object
 - avatar: `string|null`,
 - karma: `number`,
 - lang: `string`,
+- follows: `number`,
+- followers: `number`,
 - registration: `date` (UTC) in format DD/MM/YY
 
 Example:
@@ -116,6 +118,8 @@ Example:
   "avatar": null,
   "karma": -10,
   "lang": "ru",
+  "follows": 30,
+  "followers": 3,
   "registration": "10/02/21"
 }
 ```
