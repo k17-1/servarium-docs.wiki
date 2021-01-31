@@ -12,7 +12,7 @@ Response data: [`Post`](#Post)
 - owner: `string`,
 - rating: `number`,
 - type: `"text"|"post"`,
-- posted: `datetime` in UTC in the format dd/mm/yy hh:mm:ss,
+- posted: `datetime` in UTC in the format `dd/mm/yy hh:mm:ss`,
 
 Example:
 ```json
