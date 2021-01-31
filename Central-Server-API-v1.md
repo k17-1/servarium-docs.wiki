@@ -88,6 +88,13 @@ Get M posts at the N page with.
 
 Response data: array of [`PostInfo`](#PostInfo)
 
+## `/api/v1/community/:name`
+**GET** `/api/v1/community/:name`
+
+Returns info about the community.
+
+Response data: [`Community`](#Community)
+
 ## `/api/v1/community/:name/posts/text`
 **POST** `/api/v1/community/:name/posts/text`
 
@@ -104,7 +111,7 @@ Response data: empty object
 ## `/api/v1/community/:community/posts`
 **GET** `/api/v1/community/:community/posts?page=N&count=M`
 
-Get M posts at the N page.
+Get M posts at the N page sorted by time of posts.
 
 Response data: array of [`PostInfo`](#PostInfo)
 
@@ -138,6 +145,7 @@ Example:
 - avatar: `string|null`,
 - address: `string`, address of the community,
 - registration: date (UTC) in format DD/MM/YY,
+- followers: `number`, count of the followers,
 
 Example:
 ```json
@@ -147,7 +155,8 @@ Example:
   "title": "Paradise on the Earth",
   "avatar": null,
   "address": "server.od.ua/api",
-  "registration": "10/02/21"
+  "registration": "10/02/21",
+  "followers": 59,
 }
 ```
 
@@ -156,7 +165,8 @@ Example:
 - community: `string`,
 - title: `string`,
 - id: `string`, an unique identifier for the post,
-- hash: `string`, the hash of the title+body+author
+- hash: `string`, the hash of the title+body+author,
+- date: datetime in UTC in the format `dd/mm/yy hh:mm:ss`
 
 Example:
 ```json
@@ -166,6 +176,7 @@ Example:
   "title": "Why you should choose the College Server",
   "id": "the_best_college",
   "hash": "sdfhy24q3gyb35hg5b",
+  "date": "10/02/21 12:05:31"
 }
 ```
 
