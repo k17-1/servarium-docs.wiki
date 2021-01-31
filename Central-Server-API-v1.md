@@ -180,7 +180,7 @@ Example:
 - title: `string`,
 - id: `string`, an unique identifier for the post,
 - hash: `string`, the hash of the title+body+author,
-- date: datetime in UTC in the format `dd/mm/yy hh:mm:ss`,
+- posted: datetime in UTC in the format `dd/mm/yy hh:mm:ss`,
 - liked: `bool`, true if the user like this post
 
 Example:
