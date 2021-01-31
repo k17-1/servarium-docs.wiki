@@ -115,6 +115,20 @@ Get M posts at the N page sorted by time of posts.
 
 Response data: array of [`PostInfo`](#PostInfo)
 
+## `/api/v1/community/:community/posts/:post_id/like`
+**POST** `/api/v1/community/:community/posts/:post_id/like`
+
+Like the post with `post_id` id in the `community` community.
+
+Response data: empty object.
+
+## `/api/v1/community/:community/posts/:post_id/dislike`
+**POST** `/api/v1/community/:community/posts/:post_id/dislike`
+
+Dislike the post with `post_id` id in the `community` community.
+
+Response data: empty object.
+
 # Types
 ## User
 - username: `string`,
@@ -166,7 +180,8 @@ Example:
 - title: `string`,
 - id: `string`, an unique identifier for the post,
 - hash: `string`, the hash of the title+body+author,
-- date: datetime in UTC in the format `dd/mm/yy hh:mm:ss`
+- date: datetime in UTC in the format `dd/mm/yy hh:mm:ss`,
+- liked: `bool`, true if the user like this post
 
 Example:
 ```json
@@ -176,7 +191,8 @@ Example:
   "title": "Why you should choose the College Server",
   "id": "the_best_college",
   "hash": "sdfhy24q3gyb35hg5b",
-  "date": "10/02/21 12:05:31"
+  "date": "10/02/21 12:05:31",
+  "liked": true,
 }
 ```
 
